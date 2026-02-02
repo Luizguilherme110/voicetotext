@@ -1,12 +1,12 @@
-# Voice to Text (Online API)
+# Voice to Text (API Online)
 
-## Setup
+## Configuração
 
-1. Create a `.env` file based on `.env.example` and add your API key.
-2. Install dependencies:
+1. Crie um arquivo `.env` baseado em `.env.example` e adicione sua API key.
+2. Instale as dependências:
    - `npm install`
 
-## Usage
+## Uso
 
 - `node transcribe.js path/to/audio.mp3`
 - `node transcribe.js path/to/audio.mp3 --out output.txt`
@@ -16,7 +16,7 @@
 - `node transcribe.js path/to/audio.mp3 --vtt output.vtt`
 - `node transcribe.js path/to/audio.mp3 --summary --summary-out summary.txt`
 
-You can set optional environment variables:
-- `OPENAI_TRANSCRIBE_MODEL` (default: gpt-4o-mini-transcribe)
-- `OPENAI_TRANSCRIBE_LANGUAGE` (e.g., `pt`). If not set, language is auto-detected.
-- `OPENAI_SUMMARY_MODEL` (default: gpt-4.1-mini)
+Você pode definir variáveis de ambiente opcionais:
+- `OPENAI_TRANSCRIBE_MODEL` (padrão: gpt-4o-mini-transcribe)
+- `OPENAI_TRANSCRIBE_LANGUAGE` (ex.: `pt`). Se não for definido, o idioma é detectado automaticamente.
+- `OPENAI_SUMMARY_MODEL` (padrão: gpt-4.1-mini)
